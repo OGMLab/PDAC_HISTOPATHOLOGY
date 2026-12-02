@@ -1,0 +1,11 @@
+name: seurat_convert
+channels:
+  - defaults
+dependencies:
+  - r-seurat
+  - r-base
+  - r-matrix
+  - r-hdf5r
+  - scanpy
+  - pybind11
+  - boost-cpp
