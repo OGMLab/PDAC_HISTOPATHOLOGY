@@ -87,8 +87,8 @@ H&E images are expected as `IMAGE_DIR/<site>/<magnification>/<case_id>_<magnific
 
 | Model | Notebook | Description |
 |---|---|---|
-| Model 2 | `HistoScores_10FoldCV.ipynb` | Regression of the 12 pathologist histopathology scores (Cellularity, Variant, Growth, Size, Nucleus, Chromatin, Mitosis, Nucleoli, Apoptosis, Fibrosis, CAFs, Vascularity) from frozen Prov-GigaPath embeddings; one regression head per score, 10-fold case-level cross-validation. Writes `feature_attribution_manifest.json`, used by the downstream notebooks. |
-| Model 1 (Site-Informed) | `SiteInformed_10FoldCV.ipynb` | Tumor-site classifier head on frozen Prov-GigaPath embeddings; stage 1 at 10x, stage 2 at 20x; 10-fold case-level cross-validation. |
+| Model 2 (Histopathology Scores)| `HistoScores_10FoldCV.ipynb` | Regression of the 12 pathologist histopathology scores (Cellularity, Variant, Growth, Size, Nucleus, Chromatin, Mitosis, Nucleoli, Apoptosis, Fibrosis, CAFs, Vascularity) from frozen Prov-GigaPath embeddings; one regression head per score, 10-fold case-level cross-validation. Writes `feature_attribution_manifest.json`, used by the downstream notebooks. |
+| Model 0 (GigaPath) and Model 1 (Site-Informed) | `SiteInformed_10FoldCV.ipynb` | Tumor-site classifier head on frozen Prov-GigaPath embeddings; stage 1 at 10x, stage 2 at 20x; 10-fold case-level cross-validation. |
 | Model 3 (Score-Informed) | `ScoreInformed_10FoldCV.ipynb` | Two-stage site classifier: Model 2 predicts the 12 scores per image, then logistic regression (plus random forest and SVM for comparison) predicts site from the scores; 10-fold case-level cross-validation. Writes `ensemble_features.csv`. |
 
 ### Analyses
