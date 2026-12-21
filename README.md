@@ -46,6 +46,7 @@ This repository contains the Jupyter notebooks used for the histopathology AI an
 │   ├── Tumor_Clusters.ipynb
 │   ├── T_Cell_Clusters.ipynb
 │   ├── HotSpot.ipynb
+│   ├── HotSpot_Category_Enrichments.ipynb
 │   └── LIANA.ipynb
 │
 └── Clinical
@@ -115,7 +116,7 @@ Run in the order below; each notebook's header lists its inputs.
 | 3 | `Subclusters_DGE.ipynb` | Lineage and sublineage UMAPs, cluster and lineage DGE, composition bars and per-patient composition statistics between cohorts, from the annotated object. |
 | 4 | `CAF_Clusters.ipynb`, `Myeloid_Clusters.ipynb`, `Tumor_Clusters.ipynb` | Weighted functional-category and metaprogram enrichment across clusters from ranked cluster genes, with heatmaps. |
 | 5 | `T_Cell_Clusters.ipynb` | T-cell cluster DE and program enrichment (CD8 effector, NK, helper, memory and regulatory clusters). |
-| 6 | `HotSpot.ipynb` | Gene-module discovery with HotSpot per lineage and cohort (geometric sketching to 5,000 cells), module enrichment (Enrichr: GO, KEGG, Reactome) and between-cohort tests. |
+| 6 | `HotSpot.ipynb` and 'HotSpot_Category_Enrichments.ipynb'| Gene-module discovery with HotSpot per lineage and cohort (geometric sketching to 5,000 cells), module enrichment (Enrichr: GO, KEGG, Reactome) and between-cohort tests. |
 | 7 | `LIANA.ipynb` | Cell–cell communication: per-cohort LIANA consensus ranking, per-sample differential tests between cohorts, Tensor-cell2cell decomposition and program figures. |
 
 ## Clinical analyses
